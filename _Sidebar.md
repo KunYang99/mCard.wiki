@@ -7,5 +7,5 @@
    * [Manage lab members or collaborators](https://github.com/windMe99/HSSPM/wiki/Manage-lab-members-or-collaborators)
    * [Add/edit/delete data](https://github.com/windMe99/HSSPM/wiki/Add-edit-delete-data) 
    * [sample stock portal](https://github.com/windMe99/HSSPM/wiki/Tips-and-tricks-for-sample-stock-portal) 
-   * project portal
+   * [project portal](https://github.com/windMe99/HSSPM/wiki/Tips-and-tricks-for-project-portal)
    * clinical data portal
