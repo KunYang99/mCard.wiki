@@ -8,4 +8,4 @@
    * [Add/edit/delete data](https://github.com/windMe99/HSSPM/wiki/Add-edit-delete-data) 
    * [sample stock portal](https://github.com/windMe99/HSSPM/wiki/Tips-and-tricks-for-sample-stock-portal) 
    * [project portal](https://github.com/windMe99/HSSPM/wiki/Tips-and-tricks-for-project-portal)
-   * clinical data portal
+   * [clinical data portal](https://github.com/windMe99/HSSPM/wiki/Tips-and-tricks-for-clinical-data-portal)
