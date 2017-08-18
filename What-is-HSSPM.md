@@ -2,4 +2,5 @@ HSSPM is a light-weighted management system specifically designed for clinical a
 
 It has four portals to meet the needs of tracking samples and transfer history, projects and datasets, and clinic data. 
 * Sample Stock Portal -- provides de-identified subject data (e.g. gender, population) and samples data (e.g. type, label, location), and initiates and monitors sample transfer.
-<img src="https://github.com/windMe99/images/blob/master/sample_portal.png" width="500">
+<img src="https://github.com/windMe99/images/blob/master/sample_portal.png" width="300">
+<img src="https://github.com/windMe99/images/blob/master/sample_portal2.png" width="300">
