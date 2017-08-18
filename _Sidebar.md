@@ -3,7 +3,7 @@
 * Installation
    * Install on Amazon instance
    * [Install on Linx or MacOS](https://github.com/windMe99/HSSPM/wiki/Install-on-Linux-or-Mac)
-* Usage
+* Tutorial
    * [Manage lab members or collaborators](https://github.com/windMe99/HSSPM/wiki/Manage-lab-members-or-collaborators)
    * [Add/edit/delete data](https://github.com/windMe99/HSSPM/wiki/Add-edit-delete-data) 
    * sample stock portal 
