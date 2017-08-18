@@ -15,7 +15,7 @@ From here, you can learn how to install and use HSSPM in your daily research lif
    * [Manage lab members or collaborators](https://github.com/windMe99/HSSPM/wiki/Manage-lab-members-or-collaborators)
    * [Add/edit/delete data](https://github.com/windMe99/HSSPM/wiki/Add-edit-delete-data) 
    * [Tips and tricks for sample stock portal](https://github.com/windMe99/HSSPM/wiki/Tips-and-tricks-for-sample-stock-portal) 
-   * Tips and tricks for project portal
+   * [Tips and tricks for project portal](https://github.com/windMe99/HSSPM/wiki/Tips-and-tricks-for-project-portal)
    * Tips and tricks for clinical data portal
    
 
