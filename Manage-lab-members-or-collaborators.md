@@ -2,6 +2,7 @@ Administrators can use `Administration Portal` to manage lab member and collabor
 
 1. Go to `Administration Portal` via `Dashboard`
 2. To view all the members, click `Members` ---> `List all`
+
 [[https://github.com/windMe99/images/blob/master/view_members.png]]
 3. To add new members, click  `Members` ---> `Add New`
  
