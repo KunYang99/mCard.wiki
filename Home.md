@@ -9,14 +9,14 @@ From here, you can learn how to install and use HSSPM in your daily research lif
    * Collaborative project where research data and samples are needed to be shared among different groups or institutes
    * Company who wants to manage translational research data online
 * How to install HSSPM
-   * Install on Amazon instance
-   * [Install on Linux or MacOS](https://github.com/windMe99/HSSPM/wiki/Install-on-Linux-or-Mac)
+   * [Install on Amazon instance](https://github.com/KunYang99/HSSPM/wiki/Install-on-Amazon-instance)
+   * [Install on Linux or MacOS](https://github.com/KunYang99/HSSPM/wiki/Install-on-Linux-or-Mac)
 * How to use HSSPM
-   * [Manage lab members or collaborators](https://github.com/windMe99/HSSPM/wiki/Manage-lab-members-or-collaborators)
-   * [Add/edit/delete data](https://github.com/windMe99/HSSPM/wiki/Add-edit-delete-data) 
-   * [Tips and tricks for sample stock portal](https://github.com/windMe99/HSSPM/wiki/Tips-and-tricks-for-sample-stock-portal) 
-   * [Tips and tricks for project portal](https://github.com/windMe99/HSSPM/wiki/Tips-and-tricks-for-project-portal)
-   * [Tips and tricks for clinical data portal](https://github.com/windMe99/HSSPM/wiki/Tips-and-tricks-for-clinical-data-portal)
+   * [Manage lab members or collaborators](https://github.com/KunYang99/HSSPM/wiki/Manage-lab-members-or-collaborators)
+   * [Add/edit/delete data](https://github.com/KunYang99/HSSPM/wiki/Add-edit-delete-data) 
+   * [Tips and tricks for sample stock portal](https://github.com/KunYang99/HSSPM/wiki/Tips-and-tricks-for-sample-stock-portal) 
+   * [Tips and tricks for project portal](https://github.com/KunYang99/HSSPM/wiki/Tips-and-tricks-for-project-portal)
+   * [Tips and tricks for clinical data portal](https://github.com/KunYang99/HSSPM/wiki/Tips-and-tricks-for-clinical-data-portal)
    
 
  
