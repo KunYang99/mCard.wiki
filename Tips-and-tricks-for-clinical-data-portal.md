@@ -1,3 +1,9 @@
+Watch our tutorial video on YouTube, Part 3:
+
+[![How to use HSSPM to manage your research](https://github.com/KunYang99/images/blob/master/youtube_usage.png)](https://youtu.be/FrIfjA7B2zI)
+
+## Tips:
+
 `Clinical Data Portal` is a place where users can manage subjects and schedule events
 
 Tips and tricks:
