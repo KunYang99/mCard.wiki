@@ -1,3 +1,9 @@
+Watch our tutorial video on YouTube, Part 5:
+
+[![How to use HSSPM to manage your research](https://github.com/KunYang99/images/blob/master/youtube_usage.png)](https://youtu.be/FrIfjA7B2zI)
+
+## Tips:
+
 `Sample Stock Portal` is a place where users can share data about subjects and samples.
 
 Tips and tricks:
