@@ -7,6 +7,7 @@ Administrators can use `Administration Portal` to manage lab member and collabor
 3. To add new members, click  `Members` ---> `Add New`
  
    [[https://github.com/windMe99/images/blob/master/add_new_member.png]]
+
 4. The access level is controlled by groups. There are 5 pre-designed groups:
    * admin --- can access `Administration Portal` to manage data
    * sample --- can access `Sample Stock Portal` to view and download de-identified subjects data and samples data 
