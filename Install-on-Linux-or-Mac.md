@@ -1,3 +1,9 @@
+Watch our tutorial video on YouTube:
+ 
+[![How to Install](https://github.com/KunYang99/images/blob/master/youtube_install_mac.png)](https://youtu.be/RvSlEvd2HqE)
+
+## Instructions:
+
 1. install Ruby and MySQL, and start MySQL server
    * [how to install Ruby](https://www.ruby-lang.org/en/documentation/installation/)
    * [how to install MySQL](https://dev.mysql.com/doc/refman/5.7/en/installing.html)
