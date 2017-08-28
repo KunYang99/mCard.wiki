@@ -1,5 +1,9 @@
 HSSPM is a light-weighted management system specifically designed for clinical and wet lab research
 
+Watch our video on YouTube: 
+
+[![What is HSSPM](https://img.youtube.com/vi/yhh4-7SyqtI/0.jpg)](https://youtu.be/yhh4-7SyqtI)
+
 It has four portals to meet the needs of tracking samples and transfer history, projects and datasets, and clinic data. 
 * Sample Stock Portal -- provides de-identified subject data (e.g. gender, population) and samples data (e.g. type, label, location), and initiates and monitors sample transfer.
 <img src="https://github.com/windMe99/images/blob/master/sample_portal.png" width="300">
