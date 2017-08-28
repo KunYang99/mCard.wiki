@@ -2,7 +2,7 @@
 * [What is HSSPM](https://github.com/KunYang99/HSSPM/wiki/What-is-HSSPM)
 * Installation
    * [Install on Amazon instance](https://github.com/KunYang99/HSSPM/wiki/Install-on-Amazon-instance)
-   * [Install on Linx or MacOS](https://github.com/KunYang99/HSSPM/wiki/Install-on-Linux-or-Mac)
+   * [Install on Linux or MacOS](https://github.com/KunYang99/HSSPM/wiki/Install-on-Linux-or-Mac)
 * Tutorial
    * [Manage lab members or collaborators](https://github.com/KunYang99/HSSPM/wiki/Manage-lab-members-or-collaborators)
    * [Add/edit/delete data](https://github.com/KunYang99/HSSPM/wiki/Add-edit-delete-data) 
