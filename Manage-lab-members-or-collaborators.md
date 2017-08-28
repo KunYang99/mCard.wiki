@@ -2,6 +2,8 @@ Watch our tutorial video on YouTube, Part 1:
 
 [![How to use HSSPM to manage your research](https://github.com/KunYang99/images/blob/master/youtube_usage.png)](https://youtu.be/FrIfjA7B2zI)
 
+## Tips:
+
 Administrators can use `Administration Portal` to manage lab member and collaborators
 
 1. Go to `Administration Portal` via `Dashboard`
