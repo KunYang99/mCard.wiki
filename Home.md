@@ -18,5 +18,7 @@ From here, you can learn how to install and use HSSPM in your daily research lif
    * [Tips and tricks for project portal](https://github.com/KunYang99/HSSPM/wiki/Tips-and-tricks-for-project-portal)
    * [Tips and tricks for clinical data portal](https://github.com/KunYang99/HSSPM/wiki/Tips-and-tricks-for-clinical-data-portal)
    
+Watch our tutorial video on YouTube:
 
+[![How to use HSSPM to manage your research](https://github.com/KunYang99/images/blob/master/youtube_usage.png)](https://youtu.be/FrIfjA7B2zI)
  
