@@ -25,4 +25,5 @@ Learn how to install HSSPM on AWS EC2 instance from YouTube:
 
    * reload configuration: `source ~/.bashrc`
    * start or restart HSSPM
-8. Now HSSPM is ready to use. You can use the IP address of EC2 instance or the domain name which you have linked to EC2 instance to access HSSPM
+8. Now HSSPM is ready to use. You can use the IP address of EC2 instance or the domain name which you have linked to EC2 instance to access HSSPM.  
+9. The default username and password for administrator is root:root. You can change the password via "Manage Your Account" or "Administration Portal"
