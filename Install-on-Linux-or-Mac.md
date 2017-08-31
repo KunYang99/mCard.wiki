@@ -1,4 +1,4 @@
-Watch our tutorial video on YouTube:
+Learn how to install HSSPM on a Mac or Linux from YouTube:
  
 [![How to Install](https://github.com/KunYang99/images/blob/master/youtube_install_mac.png)](https://youtu.be/RvSlEvd2HqE)
 
@@ -32,4 +32,21 @@ Watch our tutorial video on YouTube:
 10. Now you are ready to use HSSPM to manage your own data.  
 
 ## Important
-If it is the first time that you install HSSPM on the computer or the address of HSSPM is changed, you need to update reCAPTCHA settings.
+If it is the first time that you install HSSPM on the computer or the address of HSSPM is changed, you need to update reCAPTCHA settings. To set up reCAPTCHA:
+
+   * Go to: [https://www.google.com/recaptcha/admin#list](https://www.google.com/recaptcha/admin#list)
+   * Register new site follow instructions on the page. When choosing the type of reCAPTCHA, select reCAPTCHA V2 (validate users with the "I am not a robot" checkbox)
+   * After registration, you will get the new key and secret
+   * Update environment variables. Add or update the following two lines in ~/.bashrc:
+     
+     ```
+     export reCAPTCHA_key="YOUR_KEY"
+
+     export reCAPTCHA_secret="YOUR_SECRET"
+     ```    
+
+   * reload configuration: `source ~/.bashrc`
+   * start or restart HSSPM
+
+Learn how to set up reCAPTCHA from YouTube:
+[![How to set up reCAPTCHA for HSSPM](https://github.com/KunYang99/images/blob/master/youtube_reCAPTCHA.png)](https://youtu.be/KOJF07Xob0s)
