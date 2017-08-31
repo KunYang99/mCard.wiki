@@ -17,11 +17,11 @@ Learn how to install HSSPM on AWS EC2 instance from YouTube:
    * After registration, you will get the new key and secret
    * Update environment variables. Add or update the following two lines in ~/.bashrc:
      
-     ``
+     ```
      export reCAPTCHA_key="YOUR_KEY"
 
      export reCAPTCHA_secret="YOUR_SECRET"
-     ``    
+     ```    
 
    * reload configuration: `source ~/.bashrc`
    * start or restart HSSPM
