@@ -30,3 +30,6 @@ Watch our tutorial video on YouTube:
 [[https://github.com/windMe99/images/blob/master/login.png]]
 9. The default username and password for administrator is root:root. You can change the password via "Manage Your Account" or "Administration Portal". 
 10. Now you are ready to use HSSPM to manage your own data.  
+
+## Important
+If it is the first time that you install HSSPM on the computer or the address of HSSPM is changed, you need to update reCAPTCHA settings.
