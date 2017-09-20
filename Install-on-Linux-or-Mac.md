@@ -49,4 +49,4 @@ If it is the first time that you install mCard on the computer or the address of
    * start or restart mCard
 
 Learn how to set up reCAPTCHA from YouTube:
-[![How to set up reCAPTCHA for mCard](https://github.com/KunYang99/images/blob/master/youtube_reCAPTCHA.png)](https://youtu.be/KOJF07Xob0s)
+[![How to set up reCAPTCHA for mCard](https://github.com/KunYang99/images/blob/master/youtube_reCAPTCHA.png)](https://youtu.be/nD56OXz8DAQ)
