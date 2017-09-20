@@ -4,10 +4,9 @@ From here, you can learn how to install and use mCard in your daily research lif
 
 * [What is mCard](https://github.com/windMe99/mCard/wiki/What-is-mCard)
 * Whom can benefit from mCard
-   * A lab with need to manage their own human subjects, samples, and projects
-   * Clinical assistants who want to manage recruitment and demographic data online 
-   * Collaborative project where research data and samples are needed to be shared among different groups or institutes
-   * Company who wants to manage translational research data online
+   * Translational researchers who want to utilize and integrate clinical study and basic science research together
+   * Multiple groups or institutions with need of consistent data structure and secure sharing for collaboration   
+   * Researchers and industrial experts who want to work together to improve healthcare
 * How to install mCard
    * [Install on Amazon instance](https://github.com/KunYang99/mCard/wiki/Install-on-Amazon-instance)
    * [Install on Linux or MacOS](https://github.com/KunYang99/mCard/wiki/Install-on-Linux-or-Mac)
