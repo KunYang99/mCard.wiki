@@ -1,6 +1,6 @@
 Watch our tutorial video on YouTube, Part 4:
 
-[![How to use HSSPM to manage your research](https://github.com/KunYang99/images/blob/master/youtube_usage.png)](https://youtu.be/FrIfjA7B2zI)
+[![How to use mCard to manage your research](https://github.com/KunYang99/images/blob/master/youtube_usage.png)](https://youtu.be/FrIfjA7B2zI)
 
 ## Tips:
 
