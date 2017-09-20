@@ -1,4 +1,4 @@
-Learn how to install HSSPM on a Mac or Linux from YouTube:
+Learn how to install mCard on a Mac or Linux from YouTube:
  
 [![How to Install](https://github.com/KunYang99/images/blob/master/youtube_install_mac.png)](https://youtu.be/RvSlEvd2HqE)
 
@@ -7,18 +7,18 @@ Learn how to install HSSPM on a Mac or Linux from YouTube:
 1. install Ruby and MySQL, and start MySQL server
    * [how to install Ruby](https://www.ruby-lang.org/en/documentation/installation/)
    * [how to install MySQL](https://dev.mysql.com/doc/refman/5.7/en/installing.html)
-2. `git clone https://github.com/KunYang99/HSSPM.git`
-3. create MySQL database and load default data (e.g. ~/databases/HSSPM/dumps/seed.sql)
+2. `git clone https://github.com/KunYang99/mCard.git`
+3. create MySQL database and load default data (e.g. ~/databases/mCard/dumps/seed.sql)
    You can use [Sequel Pro](https://sequelpro.com), [MySQL Workbench](https://dev.mysql.com/doc/workbench/en/), or [command-line](https://dev.mysql.com/doc/refman/5.5/en/creating-database.html) to manage MySQL databases and tables
-4. go to HSSPM folder, for example: `cd ~/databases/HSSPM`
+4. go to mCard folder, for example: `cd ~/databases/mCard`
 5. `bundle install`
-6. create config/database.yml to link HSSPM to MySQL database. An example of database.yml
+6. create config/database.yml to link mCard to MySQL database. An example of database.yml
 ```
   development:
      adapter: mysql2
      encoding: utf8
      reconnect: false
-     database: hsspm_dev
+     database: mcard_dev
      pool: 5
      username: root
      password: root
@@ -26,13 +26,13 @@ Learn how to install HSSPM on a Mac or Linux from YouTube:
      socket: /tmp/mysql.sock
 ```  
 7. `rails s puma`
-8. Congrats, your own HSSPM system is online: [http://localhost:3000](http://localhost:3000). You will see a page like this:
+8. Congrats, your own mCard system is online: [http://localhost:3000](http://localhost:3000). You will see a page like this:
 [[https://github.com/windMe99/images/blob/master/login.png]]
 9. The default username and password for administrator is root:root. You can change the password via "Manage Your Account" or "Administration Portal". 
-10. Now you are ready to use HSSPM to manage your own data.  
+10. Now you are ready to use mCard to manage your own data.  
 
 ## Important
-If it is the first time that you install HSSPM on the computer or the address of HSSPM is changed, you need to update reCAPTCHA settings. To set up reCAPTCHA:
+If it is the first time that you install mCard on the computer or the address of mCard is changed, you need to update reCAPTCHA settings. To set up reCAPTCHA:
 
    * Go to: [https://www.google.com/recaptcha/admin#list](https://www.google.com/recaptcha/admin#list)
    * Register new site follow instructions on the page. When choosing the type of reCAPTCHA, select reCAPTCHA V2 (validate users with the "I am not a robot" checkbox)
@@ -46,7 +46,7 @@ If it is the first time that you install HSSPM on the computer or the address of
      ```    
 
    * reload configuration: `source ~/.bashrc`
-   * start or restart HSSPM
+   * start or restart mCard
 
 Learn how to set up reCAPTCHA from YouTube:
-[![How to set up reCAPTCHA for HSSPM](https://github.com/KunYang99/images/blob/master/youtube_reCAPTCHA.png)](https://youtu.be/KOJF07Xob0s)
+[![How to set up reCAPTCHA for mCard](https://github.com/KunYang99/images/blob/master/youtube_reCAPTCHA.png)](https://youtu.be/KOJF07Xob0s)
