@@ -4,10 +4,10 @@ Watch our tutorial video on YouTube, Part 5:
 
 ## Tips:
 
-`Sample Stock Portal` is a place where users can share data about subjects and samples.
+`Sample Stock Portal` is a place where users can manage specimen collation, storage, usage, and transfer.
 
 Tips and tricks:
-* The auto search form on the 'List all' page of subjects and samples can be used to quickly locate the record that you needed
+* The live filter form on the 'List all' page of subjects and samples can be used to quickly locate the record that you needed
 * The batch search function under 'Samples' main menu can help to find samples that from multiple subjects
 * Many webpages have 'Download' button, by clicking which, users can download the data to their local computer.
 * 'My Collection' module. If the user's research focuses on a subset of subjects and samples, the user can click the 'Heart' button to add them to the 'My Collection' page, from where the user can quickly access all the subjects and samples that are used in the study.
