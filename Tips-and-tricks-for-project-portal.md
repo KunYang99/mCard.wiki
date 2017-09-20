@@ -4,7 +4,7 @@ Watch our tutorial video on YouTube, Part 4:
 
 ## Tips:
 
-`Project portal` is a place where users can check the progress of the project and download the research results.
+`Project portal` is a place where users can monitor the progress of the project and share the research results.
 
 Tips and tricks:
 * On the homepage, users can quickly check all the ongoing project, ordered by the percentage of completion.
