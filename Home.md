@@ -10,6 +10,7 @@ From here, you can learn how to install and use mCard in your daily research lif
 * How to install mCard
    * [Install on Amazon instance](https://github.com/KunYang99/mCard/wiki/Install-on-Amazon-instance)
    * [Install on Linux or MacOS](https://github.com/KunYang99/mCard/wiki/Install-on-Linux-or-Mac)
+   * [Install on Windows](https://github.com/KunYang99/mCard/wiki/Install-on-Windows)
 * How to use mCard
    * [Manage lab members or collaborators](https://github.com/KunYang99/mCard/wiki/Manage-lab-members-or-collaborators)
    * [Add/edit/delete data](https://github.com/KunYang99/mCard/wiki/Add-edit-delete-data) 
