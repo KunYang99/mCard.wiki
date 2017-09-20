@@ -7,6 +7,7 @@ Install mCard on a Windows computer is easy.
 6. In Bitnami Ruby Stack console, go to the folder you just downloaded, for example `cd C:/Bitnami/rubystack-2.0.0-23/projects/mCard`
 
 Below steps are the same as installing on a Mac or Linux computer. Watch how to install mCard on a Mac or Linux computer from Youtube: [[https://youtu.be/RvSlEvd2HqE]]
+
 7. In the console, run `bundle install`
 8. create config/database.yml to link mCard to MySQL database. An example of database.yml
 ```
