@@ -1,6 +1,6 @@
 Learn how to install mCard on a Mac or Linux from YouTube:
  
-[![How to Install](https://github.com/KunYang99/images/blob/master/youtube_install_mac.png)](https://youtu.be/RvSlEvd2HqE)
+[![How to Install](https://github.com/KunYang99/images/blob/master/youtube_install_mac.png)](https://youtu.be/7ZmKPuLvNUE)
 
 ## Instructions:
 
