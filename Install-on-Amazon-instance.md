@@ -1,6 +1,6 @@
 Learn how to install mCard on AWS EC2 instance from YouTube:
 
-[![How to install mCard on AWS](https://github.com/KunYang99/images/blob/master/youtube_insall_aws.png)](https://youtu.be/T-3BSwrwMrQ) 
+[![How to install mCard on AWS](https://github.com/KunYang99/images/blob/master/youtube_insall_aws.png)](https://youtu.be/KSyEIT4R0y4) 
 
 ## Instructions
 
